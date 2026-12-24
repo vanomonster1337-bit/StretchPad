@@ -28,7 +28,7 @@ Android LSPosed/Xposed module &amp; resolution changer to stretch 4:3/3:2 screen
 ## 🚀 Download & Early Access
 
 * **Google Play:** *Coming soon (Release scheduled around New Year)*
-* **Telegram Channel & Support:** [@Andronpubgsetings](https://t.me) *(Early access, updates, and setup guides)*
+* **Telegram Channel & Support:** [https://t.me(@Andronpubgsetings)] *(Early access, updates, and setup guides)*
 
 ---
 ---
@@ -47,4 +47,6 @@ Android LSPosed/Xposed module &amp; resolution changer to stretch 4:3/3:2 screen
 ## 📲 Где скачать и следить за релизом
 
 * **Google Play:** *Скоро релиз*
-* **Telegram-канал разработчика:** [@Andronpubgsetings](https://t.me) *(Ранний доступ, инструкции и связь)*
+* **Telegram-канал разработчика:** (https://t.me)[@Andronpubgsetings](https://t.me) *(Ранний доступ, инструкции и связь)*
+также видеообзоры и дальнейшее наблюдения за развитием проекта можно посмотреть на YouTube канале
+https://youtube.com/@pubgmobilesetings?si=ts4-AlrSc0xgM6PT
